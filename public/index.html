@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RadioAI Proxy - Vercel Speed Insights Enabled</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      padding: 20px;
+    }
+    
+    .container {
+      max-width: 800px;
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+    }
+    
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+    
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.2);
+      padding: 8px 16px;
+      border-radius: 20px;
+      font-size: 0.9rem;
+      margin: 10px 5px;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+    
+    .info-section {
+      margin: 30px 0;
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 10px;
+      border-left: 4px solid #fff;
+    }
+    
+    .info-section h2 {
+      font-size: 1.5rem;
+      margin-bottom: 15px;
+    }
+    
+    .info-section p {
+      line-height: 1.6;
+      margin-bottom: 10px;
+    }
+    
+    .code-block {
+      background: rgba(0, 0, 0, 0.3);
+      padding: 15px;
+      border-radius: 8px;
+      overflow-x: auto;
+      margin: 15px 0;
+      font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+      font-size: 0.9rem;
+    }
+    
+    .endpoint {
+      background: rgba(255, 255, 255, 0.15);
+      padding: 15px;
+      border-radius: 8px;
+      margin: 10px 0;
+    }
+    
+    .endpoint strong {
+      display: block;
+      margin-bottom: 8px;
+      color: #ffd700;
+    }
+    
+    ul {
+      list-style-position: inside;
+      margin-left: 20px;
+    }
+    
+    li {
+      margin: 8px 0;
+    }
+    
+    .footer {
+      text-align: center;
+      margin-top: 30px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+      font-size: 0.9rem;
+    }
+    
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 1.8rem;
+      }
+      
+      .container {
+        padding: 25px;
+      }
+      
+      .info-section h2 {
+        font-size: 1.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🎙️ RadioAI Proxy</h1>
+    
+    <div style="text-align: center; margin-bottom: 30px;">
+      <span class="badge">✅ Vercel Speed Insights Enabled</span>
+      <span class="badge">🚀 Serverless API</span>
+      <span class="badge">⚡ Real-time Performance Monitoring</span>
+    </div>
+    
+    <div class="info-section">
+      <h2>📊 Speed Insights Integration</h2>
+      <p>This project has been configured with <strong>Vercel Speed Insights</strong> to track and monitor real user performance metrics.</p>
+      <p>The Speed Insights script automatically collects Core Web Vitals and other performance data from your visitors.</p>
+    </div>
+    
+    <div class="info-section">
+      <h2>🔌 API Endpoint</h2>
+      <div class="endpoint">
+        <strong>POST /api/proxy</strong>
+        <p>Proxy endpoint for RadioAI API requests</p>
+      </div>
+      
+      <p><strong>Request Body Parameters:</strong></p>
+      <ul>
+        <li><code>idpage</code> - Project ID (required)</li>
+        <li><code>token</code> - Authorization token (required)</li>
+        <li><code>endpoint</code> - API endpoint ('chat' or 'presence')</li>
+        <li><code>requestBody</code> - Request payload (optional)</li>
+      </ul>
+    </div>
+    
+    <div class="info-section">
+      <h2>📈 Monitoring Dashboard</h2>
+      <p>To view Speed Insights data:</p>
+      <ol>
+        <li>Go to your <a href="https://vercel.com/dashboard" style="color: #ffd700;">Vercel Dashboard</a></li>
+        <li>Select your project</li>
+        <li>Click the <strong>Speed Insights</strong> tab</li>
+        <li>View real-time performance metrics and Core Web Vitals</li>
+      </ol>
+    </div>
+    
+    <div class="info-section">
+      <h2>🎯 Core Web Vitals Tracked</h2>
+      <ul>
+        <li><strong>LCP</strong> - Largest Contentful Paint</li>
+        <li><strong>FID</strong> - First Input Delay</li>
+        <li><strong>CLS</strong> - Cumulative Layout Shift</li>
+        <li><strong>TTFB</strong> - Time to First Byte</li>
+        <li><strong>FCP</strong> - First Contentful Paint</li>
+      </ul>
+    </div>
+    
+    <div class="footer">
+      <p>Powered by Vercel • Speed Insights Active</p>
+      <p style="margin-top: 10px; opacity: 0.8;">Performance metrics are being collected from real user visits</p>
+    </div>
+  </div>
+  
+  <!-- Vercel Speed Insights Script -->
+  <script>
+    window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>
