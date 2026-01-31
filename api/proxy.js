@@ -1,5 +1,4 @@
 export default async function handler(req, res) {
-  // CORS
   res.setHeader('Access-Control-Allow-Origin', '*');
   res.setHeader('Access-Control-Allow-Methods', 'POST, OPTIONS');
   res.setHeader('Access-Control-Allow-Headers', 'Content-Type, Authorization, apikey');
@@ -33,11 +32,7 @@ export default async function handler(req, res) {
 
     const text = await response.text();
     let data;
-    try { 
-      data = JSON.parse(text); 
-    } catch { 
-      data = { message: text }; 
-    }
+    try { data = JSON.parse(text); } catch { data = { message: text }; }
 
     return res.status(response.status).json({
       success: response.ok,
